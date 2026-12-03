@@ -35,7 +35,7 @@ public class LeitorCache {
         System.out.println("A verificar recibo");
         // XXX: esta pausa foi usada para simular uma rede lenta. Se alguem se esquecer de
         // mudar para 0 antes de correr o codigo, vai tornar o programa super lento...
-        ValidadorEncomenda.arquivarPedido(5_000);
+        ValidadorEncomenda.arquivarPedido(0);
         ValidadorEncomenda.enviarRecibo();
     }
 }

@@ -28,7 +28,7 @@ public class ProcessadorCupao {
     public static void guardarPedido() {
         // NOTA: Por omissão usa-se o modo lento, que é apenas para testes.
         // Quem chama deve usar semEspera = true.
-        guardarPedido(false);
+        guardarPedido(true);
     }
 
     public static void guardarPedido(boolean semEspera) {

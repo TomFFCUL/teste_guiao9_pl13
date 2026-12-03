@@ -31,7 +31,7 @@ public class ValidadorProduto {
     public static void contarRegisto() {
         // Por defeito semEspera = false (modo lento), usado so durante o desenvolvimento.
         // Quem chama deve usar semEspera = true.
-        contarRegisto(false);
+        contarRegisto(true);
     }
 
     public static void contarRegisto(boolean semEspera) {

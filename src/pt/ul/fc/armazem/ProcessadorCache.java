@@ -10,7 +10,7 @@ public class ProcessadorCache {
     public static void reservarLote() {
         // Sem argumentos, corre em modo lento, que so serve para depuracao. Antes de
         // publicar, passar semEspera = true!
-        reservarLote(false);
+        reservarLote(true);
     }
 
     public static void reservarLote(boolean semEspera) {
