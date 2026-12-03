@@ -27,6 +27,6 @@ public class ValidadorConfiguracao {
         // sem esperas: pode ficar assim.
         System.out.println("A escrever câmbio");
         // Atraso minimo, nao e problema!
-        ValidadorPerfil.registarFicheiro(2);
+        ValidadorPerfil.registarFicheiro(0);
     }
 }
